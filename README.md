@@ -1,18 +1,50 @@
-# GitHub Repository Bootstrap
+# LearningMasteryForge
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Reusable learning and assessment primitives for learner models, skill graphs, rubrics, mastery tracking, adaptive review, and content links, with curriculum and pedagogical policy retained by consumers.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Learning products often need to represent learner progress, skills, assessment criteria, mastery, review priorities, and links between content and learning objectives. These concepts can be implemented differently by each product, making assessment and adaptive-learning behavior difficult to share consistently.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+LearningMasteryForge describes a reusable learning and assessment capability concept while leaving curriculum, pedagogy, learner policies, and learning outcomes under consumer ownership.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Capability areas to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Learner models:** reusable concepts for representing learner progress and relevant learning context.
+- **Skill graphs:** relationships between skills and learning objectives.
+- **Rubrics:** structured assessment criteria and evaluation context.
+- **Mastery tracking:** learner progress against consumer-defined mastery criteria.
+- **Adaptive review:** review priorities informed by learner progress and consumer-owned pedagogical policy.
+- **Content links:** relationships between learning content, skills, and assessment context.
+- **Interoperability:** explore relevant assessment and content standards where confirmed consumers need them.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are capability areas to validate, not claims that mastery measurement, assessment accuracy, learning gains, or educational efficacy have been demonstrated.
+
+## Product boundaries still to validate
+
+The concept is a reusable learning and assessment capability, not a full LMS, course platform, or content marketplace. Consumers own curriculum, pedagogy, learner policies, assessment meaning, and learning outcomes.
+
+“Mastery” is consumer-defined and context-dependent; no universal mastery threshold or learning result is implied. A reusable primitive must not impose a curriculum, rubric, pedagogical policy, or consequential learner decision on consuming products.
+
+The canonical maintainer, actual consumers, stable versioned contract, supported runtimes, compatibility, conformance, and distribution details remain open for validation.
+
+## Product documentation
+
+- [Capability overview](docs/product/overview.md)
+- [Capability scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No package ownership, supported runtime, schema/API contract, assessment standard adoption, provider, architecture, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not LearningMasteryForge product functionality.
 
 ## Why this exists
 
